@@ -1,6 +1,6 @@
-# Walmart Sales — Weekly sales prediction
+# Walmart Sales - Weekly sales prediction
 
-> Mandatory project for **block 3** (Predictive analysis of structured data using artificial intelligence) of the French **CDSD certification** — Concepteur Développeur en Science des Données | RNCP35288 | JEDHA
+> Mandatory project for **block 3** (Predictive analysis of structured data using artificial intelligence) of the French **CDSD certification** - Concepteur Développeur en Science des Données | RNCP35288 | JEDHA
 
 ## Problem statement
 
@@ -8,7 +8,7 @@ Walmart's marketing department wants to better understand how economic and envir
 
 ## Data
 
-- **Source** : `Walmart_Store_sales.csv` — historical Walmart sales data from **February 2010 to October 2012**.
+- **Source** : `Walmart_Store_sales.csv` - historical Walmart sales data from **February 2010 to October 2012**.
 - **Scope**: 20 stores (numbered 1 to 20).
 - **Variables** :
 
@@ -86,6 +86,6 @@ via a scikit-learn pipeline).
 
 ## Author
 
-**Geoffrey MADALINSKI** — Certification CDSD (RNCP35288) - JEDHA
+**Geoffrey MADALINSKI** - Certification CDSD (RNCP35288) - JEDHA
 
 ---
